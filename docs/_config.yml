@@ -1,0 +1,23 @@
+title: 拾光者的工作台
+description: 公文写作 · AI 协作 · 成果归档
+theme: minima
+lang: zh-CN
+encoding: utf-8
+
+author: 拾光者
+
+header_pages:
+  - notes/公文格式速查.md
+  - notes/AI协作的七个动作.md
+  - notes/Markdown十五分钟.md
+  - about.md
+
+minima:
+  date_format: "%Y-%m-%d"
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+show_excerpts: true
+permalink: /:title/
