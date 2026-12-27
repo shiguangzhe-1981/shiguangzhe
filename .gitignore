@@ -1,0 +1,44 @@
+# Python 字节码与缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+.venv/
+venv/
+ENV/
+
+# 构建产物
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 测试与工具缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 密钥与本地配置（不要提交）
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+credentials.json
+*.pat
+*token*
+
+# 原始数据默认不进仓库，需要公开子集时再单独加白名单
+data/
+raw/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
