@@ -87,20 +87,23 @@ https://shiguangzhe-1981.github.io/shiguangzhe/
 
 ## 怎么往里加东西
 
+仓库有两个分支：**`main`** 是资料室（模板、说明、中医知识库），**`gh-pages`** 是网站橱窗。**网站只认 `gh-pages`。**
+
 三种方式，从易到难。
 
 **第一种：网页上直接建（推荐）**
 
-1. 打开仓库页面，点右上角 `Add file` → `Create new file`
-2. 文件名框里写 `docs/notes/新笔记.md`（斜杠会自动变成文件夹）
-3. 正文区直接写字
-4. 拉到页面最下面，点绿色的 `Commit changes`
+1. 打开仓库页面，左上角分支下拉框切到 `gh-pages`
+2. 点右上角 `Add file` → `Create new file`
+3. 文件名框里写 `notes/新笔记.md`（斜杠会自动变成文件夹）
+4. 正文开头写三行 front matter（见 [使用说明](使用说明.md)）
+5. 拉到页面最下面，点绿色的 `Commit changes`
 
-写完刷新网站首页，它就已经在里面了。
+等一分钟，网站上就有了。
 
 **第二种：让 AI 代劳**
 
-把文件交给 WorkBuddy，说一句「推到 GitHub 知识库」，由它提交。你不用记任何命令。
+把文件交给 WorkBuddy，说一句「推到 GitHub 知识库」，由它同时更新两个分支。你不用记任何命令。
 
 **第三种：本地 Git**
 
@@ -143,6 +146,7 @@ pip install -r requirements.txt   # 文件出现后再执行
 - 2026-12-06：仓库建立。
 - 2026-12-27：导入 `tcm-wiki/`（77 文件），补齐根 README 与 `.gitignore`。
 - 2026-12-27：新增工作台内容——`docs/` 网站、三张速查卡、三份模板、`使用说明.md`。
+- 2026-12-27：网站上线（Pages 从 `gh-pages` 分支发布），`main` 为资料室、`gh-pages` 为网站橱窗。
 
 ---
 
